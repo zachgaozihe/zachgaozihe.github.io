@@ -2,7 +2,7 @@
 layout: default
 permalink: /docsify/ #/blog/
 title: AI-road-map
-nav: true
+nav: false
 nav_order: 1
 pagination:
   enabled: true
