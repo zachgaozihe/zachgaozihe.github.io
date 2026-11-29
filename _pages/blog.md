@@ -1,7 +1,7 @@
 ---
 layout: default
-permalink: /docsify/ #/blog/
-title: AI-road-map
+permalink: /blog/
+title: blog
 nav: false
 nav_order: 1
 pagination:
